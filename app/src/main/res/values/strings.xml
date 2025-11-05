@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MiReproductor</string>
+
+    <string name="my_music_library">Mi Biblioteca Musical</string>
+
+    <string name="album_art">Carátula del álbum</string>
+    <string name="play_pause">Reproducir/Pausar</string>
+    <string name="stop">Detener</string>
+    <string name="play_icon">Icono de reproducción</string>
+
+    <string name="music_icon">Icono de música</string>
+    <string name="no_song_playing">No hay canción reproduciéndose</string>
+
+    <string name="notification_channel_name">Reproductor de Música</string>
+    <string name="notification_channel_description">Controles de reproducción</string>
+</resources>

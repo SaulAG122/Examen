@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="matrix_green">#00FF41</color>
+    <color name="matrix_green_dark">#008F25</color>
+    <color name="matrix_black">#000000</color>
+    <color name="matrix_dark_card">#1C1C1C</color>
+    <color name="matrix_card_stroke">#3300FF41</color>
+
+    <color name="primary">@color/matrix_green</color>
+    <color name="primary_dark">@color/matrix_green_dark</color>
+    <color name="secondary">@color/matrix_green</color>
+    <color name="secondary_dark">@color/matrix_green_dark</color>
+
+    <color name="background">@color/matrix_black</color>
+    <color name="card_background">@color/matrix_dark_card</color>
+    <color name="card_stroke">@color/matrix_card_stroke</color>
+
+    <color name="text_primary">@color/matrix_green</color>
+    <color name="text_secondary">@color/matrix_green_dark</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
